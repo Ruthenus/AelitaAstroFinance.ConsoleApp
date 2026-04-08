@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AelitaAstroFinance</RootNamespace>
+    <Version>2.0.0</Version>
+    <Authors>Ruthenus</Authors>
+    <Company>AelitaAstroFinance</Company>
+    <Description>Консольний додаток для аналізу курсів валют НБУ та зображення дня NASA APOD</Description>
+    <UserSecretsId>0aa11b3b-d8b6-44af-a6d8-713712edb1a1</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.5" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="10.0.5" />
+  </ItemGroup>
+
+</Project>
